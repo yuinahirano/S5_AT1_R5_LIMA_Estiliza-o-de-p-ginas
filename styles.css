@@ -1,0 +1,164 @@
+body {
+    background-color: rgb(211, 255, 229);
+    margin: 0;
+
+}
+/*-------------------*/
+/*CABEÇALHO*/
+/*-------------------*/
+
+header {
+    background: rgb(0, 87, 13);
+    padding: 50px;
+    align-content: center;
+    
+    
+}
+
+header h1 {
+    font-size: 60px;
+    color: rgb(186, 255, 178);
+}
+
+header h3 {
+    font-size: 25px;
+    color: rgb(85, 210, 71);
+
+}
+
+header p {
+    font-size: 20px;
+    color: rgb(85, 210, 71);
+
+}
+
+.logo img {
+    width: 100px;
+    height: 100px;
+    text-align: right;
+}
+/*-------------------*/
+/*BARRA DE NAVEGAÇÃO*/
+/*-------------------*/
+nav {
+    background: rgb(1, 52, 25);
+    padding: 30px;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+
+}
+
+nav a {
+    /* display: flex; */
+    color: rgb(186, 255, 178);
+    font-size: 20px;
+    padding: 10px;
+    align-items: center;
+}
+
+nav a:hover{
+    color: white;
+}
+
+/*-------------------*/
+/*HOME PRINCIPAL*/
+/*-------------------*/
+.homePrincipal{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: flex-start;
+}
+
+.homePrincipal .texto h2{
+    text-align: center;
+    font-size: 40px;
+    color: rgb(83, 154, 25);
+}
+
+.homePrincipal .texto p{
+    text-align: center;
+    font-size: 25px;
+    color: rgb(13, 70, 46);
+}
+
+.texto{
+    margin-top: 90px;
+    margin-right: 30px;
+    margin-left: 30px;
+}
+/*-------------------*/
+/*BARRA LATERAL*/
+/*-------------------*/
+
+aside {
+    align-self: stretch;
+    background: rgb(83, 154, 25);
+    color: rgb(13, 70, 46);
+    width: 300px;
+    height: 500px;
+    margin: 0;
+    padding-top: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+aside h3, aside p{
+    margin-right: 20px;
+    margin-left: 30px;
+}
+
+/*---------*/
+/*IMAGEM*/
+/*---------*/
+
+section{
+    background-color: rgb(0, 63, 29);
+    display: flex;
+    justify-content: center;
+
+}
+
+.imagem section img {
+    width: 30%;
+    max-width: 600px;
+    margin: 20px;
+    border-radius: 10px;
+
+}
+
+/*-------------------------*/
+/*BLOCOS COM OS OBJETIVOS*/
+/*------------------------*/
+.blocos p strong{
+    font-size: 30px;
+}
+
+.blocos p {
+    font-size: 20px;
+}
+
+.blocos{
+    background-color: rgb(20, 95, 30);
+    color: rgb(149, 210, 151);
+    padding: 30px;
+    /*top, right, bottom, left*/
+    margin: 50px 150px 30px 150px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+/*-----------*/
+/*RODAPÉ*/
+/*-----------*/
+footer {
+    background: rgb(0, 63, 29);
+    color: rgb(149, 210, 151);
+    margin: 0px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: center;
+}
