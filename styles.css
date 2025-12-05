@@ -64,6 +64,8 @@ nav a:hover{
 /*-------------------*/
 /*HOME PRINCIPAL*/
 /*-------------------*/
+
+/*PARTE: textos*/
 .homePrincipal{
     display: flex;
     flex-direction: row;
@@ -88,10 +90,8 @@ nav a:hover{
     margin-right: 30px;
     margin-left: 30px;
 }
-/*-------------------*/
-/*BARRA LATERAL*/
-/*-------------------*/
 
+/*PARTE: barra lateral*/
 aside {
     align-self: stretch;
     background: rgb(83, 154, 25);
